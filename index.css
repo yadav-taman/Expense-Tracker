@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f4f7;
+    padding:30px;
+}
+
+h1{
+    margin-bottom:30px;
+    font-size:50px;
+}
+
+.App{
+    display:flex;
+    gap:30px;
+}
+
+.Add_Expense{
+    width:350px;
+    background:#8bb7f0;
+    padding:25px;
+    border-radius:20px;
+}
+
+.Add_Expense h3{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.Add_Expense h5{
+    margin-top:25px;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.Add_Expense input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.Add_Expense button{
+    width:100%;
+    padding:15px;
+    margin-top:25px;
+    border:none;
+    border-radius:10px;
+    background:#2f5fb3;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.Right_Side{
+    flex:1;
+}
+
+.Cards{
+    display:flex;
+    gap:20px;
+}
+
+.Current_Amount,
+.Expense,
+.Balance{
+    flex:1;
+    height:130px;
+    border-radius:20px;
+    color:white;
+    text-align:center;
+    padding-top:25px;
+}
+
+.Current_Amount{
+    background:#22c55e;
+}
+
+.Expense{
+    background:#ef4444;
+}
+
+.Balance{
+    background:#3b82f6;
+}
+
+.Current_Amount h2,
+.Expense h2,
+.Balance h2{
+    margin-top:10px;
+    font-size:40px;
+}
+
+.Recent_Expenses{
+    margin-top:20px;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    min-height:280px;
+}
+
+.Recent_Expenses h3{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.expense-row{
+    display:flex;
+    justify-content:space-between;
+    padding:18px 0;
+    border-bottom:1px solid #ddd;
+    font-size:24px;
+}
+
+.Data_Summary{
+    width:350px;
+    background-color: #8bb7f0;
+    border-radius:20px;
+    padding:25px;
+    margin-top:20px;
+}
+
+.Data_Summary h3{
+    margin-bottom:15px;
+    font-size:30px;
+}
+
+.Data_Summary h4{
+    margin-top:15px;
+    font-size:22px;
+}
